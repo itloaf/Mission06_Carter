@@ -1,0 +1,50 @@
+﻿@model Film
+
+<h1>input a new film</h1>
+<p>for the record I have never owned a television and until this semester never even owned a computer monitor, so suffice it to say I *really* don't watch movies. I asked some family members for their favourites to add though.</p>
+<p>but category, title, year, rating, and at least Director 1 are required</p><br/><br/>
+
+<form method="post">
+    <label asp-for="Category">Film Category:  </label>
+    <select asp-for="Category">
+        <option value="0">Miscellaneous</option>
+        <option value="1">Action/Adventure</option>
+        <option value="2">Comedy</option>
+        <option value="3">Drama</option>
+        <option value="4">Family</option>
+        <option value="5">Horror/Suspense</option>
+        <option value="6">Television</option>
+        <option value="7">VHS</option>
+    </select><br/>
+    <label asp-for="Title">Title:  </label>
+    <input asp-for="Title" /><br/>
+    <label asp-for="Rating">Rating:  </label>
+    <select asp-for="Rating">
+        <option value="0">NR/UR</option>
+        <option value="1">G</option>
+        <option value="2">PG</option>
+        <option value="3">PG-13</option>
+        <option value="4">R</option>
+        <option value="5">TV-Y7</option>
+        <option value="6">TV-14</option>
+        <option value="7">Other</option>
+    </select><br/>
+    <label asp-for="Year">Year:  </label>
+    <input asp-for="Year" /><br />
+    <label asp-for="Director1">Director 1:  </label>
+    <input asp-for="Director1" /><br />
+    <label asp-for="Director2">Director 2:  </label>
+    <input asp-for="Director2" /><br />
+    <label asp-for="Director3">Director 3:  </label>
+    <input asp-for="Director3" /><br />
+    <label asp-for="Edited">Edited?  </label>
+    <input type="radio" checked="checked" asp-for="Edited" value=0>
+    <label asp-for="Edited">No</label>
+    <input type="radio" value="1" asp-for ="Edited">
+    <label asp-for="Edited">Yes</label><br/>
+    <label asp-for="LentTo">Lent to:  </label>
+    <input asp-for="LentTo" /><br />
+    <label asp-for="Notes">Notes:  </label>
+    <input maxlength="25" asp-for="Notes" /><br />
+    <button type="submit">submit</button>
+</form>
